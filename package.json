@@ -1,0 +1,28 @@
+{
+  "name": "co-fuhrer",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "register": "tsx src/register.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "description": "Discord bot for the Dictators-Guild server. Companion to Co-Dictator.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dictators-Guild/Co-Fuhrer.git"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
